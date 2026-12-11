@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <strong>An open-source and self-hostable alternative to:</strong> Rewardful, FirstPromoter, and Tolt.
+  <strong>An open-source and self-hostable alternative to:</strong> Rewardful, FirstPromoter, and Tolt
 </p>
 
 <p align="center">
