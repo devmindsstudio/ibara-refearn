@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://refearnapp.com/docs">Explore the Docs »</a> | 
+  <a href="https://refearnapp.com/docs">Explore the Docs. »</a> | 
   <a href="https://discord.gg/fHw9j7P3w9">Discord Support</a>
 </p>
 
